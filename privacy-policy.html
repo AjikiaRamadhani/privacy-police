@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kebijakan Privasi aplikasi Tuturin.">
+  <title>Kebijakan Privasi — Tuturin</title>
+  <style>
+    :root { color-scheme: light; --ink: #10233f; --muted: #52647c; --brand: #bc0b3b; --mint: #e6f8f4; --line: #e5eaf0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f7f9fc; color: var(--ink); font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    main { width: min(860px, calc(100% - 32px)); margin: 36px auto; padding: clamp(24px, 5vw, 56px); background: #fff; border: 1px solid var(--line); border-radius: 24px; box-shadow: 0 16px 50px #10233f0b; }
+    header { padding: 28px; margin: -1px -1px 32px; border-radius: 18px; background: linear-gradient(135deg, #bc0b3b, #e73d58); color: #fff; }
+    header p { margin: 0 0 8px; font-weight: 700; letter-spacing: .16em; font-size: .8rem; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.15; }
+    header small { display: block; margin-top: 12px; opacity: .92; }
+    h2 { margin: 32px 0 8px; font-size: 1.25rem; line-height: 1.35; }
+    p, ul { margin-top: 8px; color: var(--muted); }
+    li { margin: 6px 0; }
+    a { color: #a30935; overflow-wrap: anywhere; }
+    .note { padding: 16px 18px; border-radius: 14px; background: var(--mint); color: #18574f; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>TUTURIN</p>
+      <h1>Kebijakan Privasi</h1>
+      <small>Berlaku mulai 22 Desember 2026 · Terakhir diperbarui 22 Desember 2026</small>
+    </header>
+
+    <p>Kebijakan ini menjelaskan bagaimana aplikasi Tuturin mengumpulkan, menggunakan, menyimpan, dan melindungi informasi saat kamu menggunakan layanan belajar bahasa Inggris kami.</p>
+    <p class="note">Tuturin dibuat untuk membantu pengguna belajar bahasa Inggris. Kami tidak menjual data pribadi dan tidak menggunakan data pelajar untuk menayangkan iklan.</p>
+
+    <h2>1. Informasi yang kami kumpulkan</h2>
+    <ul>
+      <li><strong>Informasi akun:</strong> alamat email, nama tampilan, dan data autentikasi akun yang dikelola oleh Supabase Auth. Kata sandi diproses oleh Supabase dan tidak dapat dilihat oleh admin Tuturin.</li>
+      <li><strong>Preferensi belajar:</strong> level, tujuan belajar, dan target harian yang kamu pilih.</li>
+      <li><strong>Aktivitas belajar:</strong> pelajaran yang diselesaikan, tanggal penyelesaian, nilai mastery dan nilai terbaik per langkah, durasi belajar, jumlah streak, serta kosakata yang disimpan.</li>
+      <li><strong>Foto profil:</strong> hanya jika kamu memilih mengunggahnya. Foto disimpan pada penyimpanan privat Supabase dan dapat diganti atau dihapus dari halaman profil.</li>
+      <li><strong>Ucapan untuk latihan:</strong> saat kamu memakai latihan mikrofon, sistem pengenalan suara perangkat memproses ucapan dan mengembalikan teks agar aplikasi dapat memeriksa jawaban. Tuturin tidak mengunggah atau menyimpan rekaman audio sebagai data akun. Pemrosesan pengenalan suara dapat mengikuti layanan dan kebijakan platform perangkat yang digunakan.</li>
+      <li><strong>Data teknis dasar:</strong> layanan penyedia seperti Supabase dapat memproses informasi teknis yang diperlukan untuk autentikasi, keamanan, penyimpanan, dan operasi layanan.</li>
+    </ul>
+
+    <h2>2. Cara kami menggunakan informasi</h2>
+    <p>Informasi digunakan untuk membuat dan mengamankan akun, menyajikan materi yang sesuai dengan preferensimu, menyimpan progres dan kosakata, menampilkan foto profil, membantu admin mengelola pengguna serta mengevaluasi materi, dan menyediakan fungsi aplikasi.</p>
+
+    <h2>3. Layanan pihak ketiga</h2>
+    <ul>
+      <li><strong>Supabase:</strong> menyediakan autentikasi, database, dan penyimpanan foto profil. Informasi akun dan aktivitas belajar disimpan pada layanan Supabase yang dikonfigurasi untuk Tuturin.</li>
+      <li><strong>Google Gemini:</strong> digunakan oleh admin untuk membantu menyusun draf materi. Permintaan generator mencakup fokus yang dimasukkan admin, daftar tujuan belajar aktif, serta ringkasan judul/topik materi yang sudah ada. Generator tidak memerlukan data akun atau progres pelajar.</li>
+      <li><strong>Pengenalan suara perangkat:</strong> fitur mikrofon memakai layanan pengenalan suara yang tersedia pada Android atau platform perangkat. Pemrosesan ucapan dapat dilakukan oleh penyedia platform sesuai pengaturan perangkat dan kebijakan mereka.</li>
+      <li><strong>Google Play:</strong> jika aplikasi diunduh melalui Google Play, Google dapat memproses data sesuai kebijakan privasi Google Play dan Google.</li>
+    </ul>
+    <p>Penyedia pihak ketiga memproses informasi sesuai layanan dan kebijakan privasi masing-masing. Tuturin tidak mengendalikan praktik privasi pihak ketiga tersebut.</p>
+
+    <h2>4. Pembagian informasi</h2>
+    <p>Kami tidak menjual atau menyewakan informasi pribadi. Data dapat diproses oleh penyedia layanan yang diperlukan untuk menjalankan Tuturin. Admin yang berwenang dapat melihat informasi akun dan ringkasan progres belajar untuk mengelola layanan dan mengevaluasi materi. Kami dapat mengungkapkan informasi jika diwajibkan oleh hukum yang berlaku atau diperlukan untuk melindungi keamanan layanan dan pengguna.</p>
+
+    <h2>5. Penyimpanan dan keamanan</h2>
+    <p>Data akun, preferensi, progres, dan kosakata disimpan pada layanan Supabase. Foto profil disimpan di bucket privat dengan akses yang dibatasi. Kami menerapkan pembatasan akses berbasis akun dan peran. Koneksi ke layanan menggunakan mekanisme keamanan yang disediakan penyedia. Tidak ada sistem penyimpanan atau transmisi yang dapat dijamin sepenuhnya aman.</p>
+
+    <h2>6. Masa penyimpanan dan penghapusan</h2>
+    <p>Informasi disimpan selama akun masih aktif atau selama diperlukan untuk menyediakan Tuturin. Kamu dapat menghapus foto profil dari halaman profil. Kamu juga dapat menghapus akun melalui pengaturan akun di aplikasi; permintaan tersebut menghapus akun dan data terkait dari database Tuturin. Salinan cadangan atau catatan teknis milik penyedia layanan mungkin bertahan sementara sesuai kebijakan retensi penyedia dan kewajiban hukum.</p>
+
+    <h2>7. Privasi anak</h2>
+    <p>Tuturin adalah aplikasi pembelajaran umum dan tidak dirancang khusus untuk anak di bawah usia 13 tahun. Anak yang belum cukup umur menurut hukum setempat harus menggunakan aplikasi dengan sepengetahuan dan persetujuan orang tua atau wali. Jika kamu adalah orang tua/wali dan yakin anak telah memberikan informasi kepada kami tanpa persetujuan yang diperlukan, hubungi kami agar kami dapat meninjau permintaan tersebut.</p>
+
+    <h2>8. Izin perangkat</h2>
+    <p>Izin mikrofon digunakan saat kamu memulai latihan berbicara. Akses foto digunakan saat kamu memilih foto profil. Kamu dapat mengelola izin tersebut melalui pengaturan perangkat; menolak izin dapat membuat fitur terkait tidak tersedia.</p>
+
+    <h2>9. Perubahan kebijakan</h2>
+    <p>Kami dapat memperbarui kebijakan ini ketika fitur atau praktik pengelolaan data berubah. Versi terbaru dan tanggal berlakunya akan dipublikasikan pada halaman ini.</p>
+
+    <h2>10. Hubungi kami</h2>
+    <p>Untuk pertanyaan, permintaan terkait data, atau masukan tentang kebijakan ini, hubungi:</p>
+    <p><strong>Tim Tuturin</strong><br>Email: <a href="mailto:ajikiar4@gmail.com">ajikiar4@gmail.com</a></p>
+
+    <footer>© 2026 Tuturin · Kebijakan Privasi</footer>
+  </main>
+</body>
+</html>
